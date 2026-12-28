@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>LEVEL UP | Coaching Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">LU</span><span><b>LEVEL UP</b><small>COACHING CLUB</small></span></a>
+    <div class="top-actions"><span class="live-dot">سیستم آزمایشی</span><button class="icon-btn" id="themeHint" title="LEVEL UP">⚡</button></div>
+  </header>
+
+  <main class="shell">
+    <section id="loginView" class="login-layout">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> YOUR TRAINING. YOUR LEVEL.</div>
+        <h1>هر روز قوی‌تر.<br><em>یک سطح بالاتر.</em></h1>
+        <p>برنامه‌ات را دنبال کن، پیشرفتت را ثبت کن و با تمرکز به هدفت نزدیک‌تر شو.</p>
+        <div class="hero-stats"><div><b>01</b><small>برنامه اختصاصی</small></div><div><b>02</b><small>آموزش حرکات</small></div><div><b>03</b><small>پیگیری پیشرفت</small></div></div>
+        <div class="hero-dumbbell" aria-hidden="true">🏋️</div>
+      </div>
+      <div class="login-card">
+        <div class="card-kicker">WELCOME TO THE CLUB</div>
+        <h2>ورود به باشگاه</h2><p class="muted">برای نمایش نسخه آزمایشی، نقش خودت را انتخاب کن.</p>
+        <label class="field-label" for="displayName">نام نمایشی</label>
+        <input id="displayName" class="field" placeholder="مثلاً محمد" maxlength="32">
+        <label class="field-label">ورود به کدام پنل؟</label>
+        <div class="role-choice">
+          <button class="role-card selected" data-role="coach"><span>🏆</span><b>پنل مربی</b><small>مدیریت برنامه‌ها و شاگردها</small></button>
+          <button class="role-card" data-role="student"><span>💪</span><b>پنل شاگرد</b><small>تمرین‌ها و برنامه شخصی</small></button>
+        </div>
+        <button id="enterBtn" class="primary-btn full">ورود به LEVEL UP <span>←</span></button>
+        <p class="tiny-note">این نسخه نمایشی است؛ ورود فعلاً بدون رمز و فقط روی همین مرورگر انجام می‌شود.</p>
+      </div>
+    </section>
+
+    <section id="appView" class="app-layout hidden">
+      <aside class="sidebar">
+        <div class="side-user"><div class="avatar" id="avatarLetter">L</div><div><b id="sideName">کاربر</b><small id="sideRole">مربی</small></div></div>
+        <div class="side-label">منوی اصلی</div>
+        <nav id="sideNav"></nav>
+        <div class="sidebar-bottom"><div class="mini-promo">⚡ <b>LEVEL UP</b><small>ثبات، رمز پیشرفت است.</small></div><button id="logoutBtn" class="logout-btn">↪ خروج از پنل</button></div>
+      </aside>
+
+      <section class="workspace">
+        <div class="welcome-row"><div><div class="eyebrow"><span></span> COACHING CLUB / <span id="crumb">داشبورد</span></div><h1 id="pageTitle">داشبورد</h1><p id="pageSubtitle" class="muted">نمای کلی فعالیت‌های باشگاه</p></div><div class="welcome-actions"><span class="date-chip" id="todayDate"></span><div class="avatar small-avatar" id="headerAvatar">L</div></div></div>
+        <div id="pageContent"></div>
+        <footer>LEVEL UP COACHING CLUB <span>TRAIN SMART • STAY CONSISTENT</span></footer>
+      </section>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
